@@ -6,25 +6,39 @@
 <title>Hostel - NIT Kurukshetra</title>
 
 <style>
-body { margin:0; font-family: Arial; background:#f5f9ff; }
+body {
+    margin:0; 
+    font-family: Arial; 
+    background:#f5f9ff; 
+    text-align: center;
+}
 
 nav {
+    height: 60px;
     background:#003366;
     color:white;
     display:flex;
     justify-content:space-between;
-    padding:10px 20px;
+    padding:0 5px ;
 }
 nav ul { list-style:none; display:flex; gap:15px; }
 nav a { color:white; text-decoration:none; }
+ul {
+  list-style-position: inside;
+  text-align: center;
+  padding: 0;
+}
 
 .hero {
-    background:url('hostel.png') center/cover;
-    height:300px;
-    text-align:center;
-    padding-top:100px;
+    background: 
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url('hostel.png') center/cover no-repeat;
+    height: 300px;
+    text-align: center;
+    padding-top: 100px;
+    color: white; /* optional for better contrast */
 }
-.hero h1 { color:black; }
+.hero h1 { color:rgb(245, 242, 242); }
 
 .head { text-align:center; text-decoration:underline; }
 
@@ -51,6 +65,9 @@ iframe {
     height:300px;
     border:none;
 }
+#leave{
+    text-align: center;
+}
 </style>
 
 </head>
@@ -68,27 +85,22 @@ iframe {
 </nav>
 
 <section class="hero">
-    <h1>Hostel 7 - Girivar Bhawan</h1>
-    <p>Comfortable Living for Students</p>
+    <h1>Girls Hostel - Cauvery Bhawan</h1>
 </section>
 
 <section id="about">
     <h2 class="head">About Hostel</h2>
-    <p>Facilities include mess, Wi-Fi, laundry, hot water and sports.</p>
+    <p>Cauvery Bhawan - Girls Hostel. It has single seated rooms and here girls of 2nd year Btech, Phd and Mtech and given rooms.</p>
 
     <h3 class="head">Facilities</h3>
-    <ul>
-        <li>Wi-Fi</li>
-        <li>Mess</li>
-        <li>Laundry</li>
-    </ul>
+    <p>Facilities include mess, Wi-Fi, laundry, hot water and sports.</p>
 
     <h3 class="head">Rules</h3>
-    <ol>
-        <li>No smoking or drinking</li>
-        <li>No cricket in corridors</li>
+    <ul>      
+        <li>Food is provided in mess strictly in mess timings only.</li>
+        <li>Intime - 8:30pm</li>
         <li>Maintain discipline</li>
-    </ol>
+    </ul>
 </section>
 
 <section>
@@ -104,8 +116,6 @@ iframe {
     <table>
         <tr><th>Room</th><th>Capacity</th><th>Fee</th></tr>
         <tr><td>Single</td><td>1</td><td>15000</td></tr>
-        <tr><td>Double</td><td>2</td><td>12500</td></tr>
-        <tr><td>Triple</td><td>3</td><td>10000</td></tr>
     </table>
 </section>
 
